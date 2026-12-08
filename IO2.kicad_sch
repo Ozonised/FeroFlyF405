@@ -8022,7 +8022,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MEM2061-01-188-00-A_REVA"
+		(property "Value" "MEM2061-01-188-00-A"
 			(at 244.602 115.824 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8090,7 +8090,7 @@
 				)
 			)
 		)
-		(property "MPN" "MEM2061-01-188-00-A_REVA"
+		(property "MPN" "MEM2061-01-188-00-A"
 			(at 234.95 133.35 0)
 			(hide yes)
 			(show_name no)

@@ -125,7 +125,7 @@
 		)
 		(uuid "0c442192-7010-4888-94e9-e6ed6b78b400")
 	)
-	(text "M3 Mounting Holes"
+	(text "M2 Mounting Holes"
 		(exclude_from_sim no)
 		(at 62.23 158.242 0)
 		(effects

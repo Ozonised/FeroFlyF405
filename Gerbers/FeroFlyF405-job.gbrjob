@@ -3,19 +3,19 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.6"
+      "Version": "10.0.8"
     },
-    "CreationDate": "2026-10-05T13:13:49+05:30"
+    "CreationDate": "2026-11-18T22:45:22+05:30"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "FeroFlyF405",
       "GUID": "4665726f-466c-4794-9634-30352e6b6963",
-      "Revision": "1.1"
+      "Revision": "2"
     },
     "Size": {
-      "X": 50.05,
-      "Y": 65.05
+      "X": 49.852,
+      "Y": 66.852
     },
     "LayerNumber": 4,
     "BoardThickness": 1.6,
@@ -36,7 +36,6 @@
       "PadToPad": 0.0,
       "PadToTrack": 0.0,
       "TrackToTrack": 0.16,
-      "MinLineWidth": 1.0,
       "TrackToRegion": 0.2,
       "RegionToRegion": 0.2
     }
