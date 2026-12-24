@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "FeroFlyF405")
-		(date "2026-11-18")
-		(rev "2")
+		(date "2026-12-20")
+		(rev "2.1")
 		(comment 2 "LICENSE: CERN-OHL-S-2.0 ")
 		(comment 3 "GitHub: https://github.com/Ozonised/FeroFlyF405")
 		(comment 4 "Designed by: Farhan Khan")
@@ -1513,7 +1513,7 @@
 				(justify left)
 			)
 		)
-		(pin "D_TIM8_CH1" bidirectional
+		(pin "D_TIM8_CH3N" bidirectional
 			(at 147.32 142.24 270)
 			(uuid "1d2b9109-02ee-43be-aa08-aed0a15b7d0a")
 			(effects
@@ -1938,7 +1938,7 @@
 				(justify left)
 			)
 		)
-		(pin "D_TIM8_CH1" bidirectional
+		(pin "D_TIM8_CH3N" bidirectional
 			(at 241.3 142.24 270)
 			(uuid "91ba62df-07b8-4a24-854e-8dc1c3e9193e")
 			(effects
