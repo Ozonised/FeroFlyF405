@@ -1,11 +1,11 @@
-%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
-%TF.CreationDate,2026-11-18T22:45:22+05:30*%
-%TF.ProjectId,FeroFlyF405,4665726f-466c-4794-9634-30352e6b6963,2*%
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.9*%
+%TF.CreationDate,2026-12-24T21:49:47+05:30*%
+%TF.ProjectId,FeroFlyF405,4665726f-466c-4794-9634-30352e6b6963,2.1*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Profile,NP*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-18 22:45:22*
+G04 Created by KiCad (PCBNEW 10.0.9) date 2026-12-24 21:49:47*
 %MOMM*%
 %LPD*%
 G01*

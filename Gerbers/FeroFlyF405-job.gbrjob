@@ -3,15 +3,15 @@
     "GenerationSoftware": {
       "Vendor": "KiCad",
       "Application": "Pcbnew",
-      "Version": "10.0.8"
+      "Version": "10.0.9"
     },
-    "CreationDate": "2026-11-18T22:45:22+05:30"
+    "CreationDate": "2026-12-24T21:49:47+05:30"
   },
   "GeneralSpecs": {
     "ProjectId": {
       "Name": "FeroFlyF405",
       "GUID": "4665726f-466c-4794-9634-30352e6b6963",
-      "Revision": "2"
+      "Revision": "2.1"
     },
     "Size": {
       "X": 49.852,

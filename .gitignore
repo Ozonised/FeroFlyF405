@@ -45,3 +45,17 @@ fp-info-cache
 *.FCBak
 Enclosure/FeroFlyF405 Enclosure.FCStd
 Gerbers/
+Gerbers/FeroFlyF405-B_Cu.gbl
+Gerbers/FeroFlyF405-B_Mask.gbs
+Gerbers/FeroFlyF405-B_Paste.gbp
+Gerbers/FeroFlyF405-B_Silkscreen.gbo
+Gerbers/FeroFlyF405-Edge_Cuts.gm1
+Gerbers/FeroFlyF405-F_Cu.gtl
+Gerbers/FeroFlyF405-F_Mask.gts
+Gerbers/FeroFlyF405-F_Paste.gtp
+Gerbers/FeroFlyF405-F_Silkscreen.gto
+Gerbers/FeroFlyF405-In1_Cu.g1
+Gerbers/FeroFlyF405-In2_Cu.g2
+Gerbers/FeroFlyF405-job.gbrjob
+Gerbers/FeroFlyF405.drl
+Gerbers/FeroFlyF405.zip
