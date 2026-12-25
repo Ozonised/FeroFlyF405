@@ -13,6 +13,8 @@ For those interested in the design process, watch the [YouTube Playlist](https:/
 * **CAN Transceiver:** SN65HVD230
 * **USB Port:** Type-C
 * **Firmware:** INAV
+* **Power Input:** 6S input
+* **Output current for 5V:** 2A recommended, 2.5A max
 
 ## Sponsor
 
@@ -34,6 +36,7 @@ Grab the gerbers and kicad file for the latest stable version from the **[releas
 | SD Card        |        1 | Black Box logging                                   | Push-Push SD card connector               | ❌                    |
 | Current sensor |        1 | External current-sensing module                     | 3 Pin Right Angle JST-GH                  | ❌                    |
 | SBUS           |        1 | For non inverted SBUS                               | 3 pin 2.54 Vertical Male Headers          | ❌                    |
+| Buzzer         |        1 | Buzzer output                                       | 2 Pin Right angle DF13 1.25               | ✅                    |
 
 **Note:** 
 * FeroFlyF405 follows the **Pixhawk connector and pinout standard** for its applicable peripheral interfaces and uses **JST-GH series connectors**. 
